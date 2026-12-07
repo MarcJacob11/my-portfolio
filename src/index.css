@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+:root {
+  --bg: #080808;
+  color-scheme: dark;
+
+  --text-primary: #ffffff;
+  --text-secondary: #c7c7d1;
+  --text-muted: #9a9aa8;
+  --accent: #8b5cf6;
+  --accent-hover: #a78bfa;
+  --border: #ffffff1a;
+  --card-bg: #ffffff0f;
+  --success: #22c55e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #080808;
+  }
+}
+
+html,
+body {
+  min-height: 100%;
+  background-color: var(--bg);
+}
+
+body {
+  margin: 0;
+  color: var(--text-primary);
+}
