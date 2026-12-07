@@ -5,7 +5,7 @@ function Introduction() {
     return (
         <div className="mb-10 flex flex-col gap-8 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex flex-1 flex-col items-start gap-5">
-                <h1 className="font-display text-4xl font-bold leading-tight text-white sm:text-5xl">
+                <h1 className="font-display text-4xl font-bold leading-tight text-white sm:text-4xl">
                     Hello, I'm Jacob!
                 </h1>
                 <p className="text-lg text-white">
