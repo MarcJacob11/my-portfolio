@@ -3,6 +3,8 @@
 import { memo, useEffect, useRef } from 'react';
 import { HugeiconsIcon } from '@hugeicons/react';
 import { Mail01Icon } from '@hugeicons/core-free-icons';
+import defaultAvatar from '@/assets/my-notion-face-transparent.png';
+import defaultIcon from '@/assets/wilds-logo.png';
 
 import './ProfileCard.css';
 
@@ -67,8 +69,8 @@ const isDark = color => {
 };
 
 const ProfileCard = ({
-  avatarUrl = 'src/assets/my-notion-face-transparent.png',
-  iconUrl = 'src/assets/wilds-logo.png',
+  avatarUrl = defaultAvatar,
+  iconUrl = defaultIcon,
   miniAvatarUrl,
   name = 'Marc Jacob Oira',
   title = 'Junior Developer',

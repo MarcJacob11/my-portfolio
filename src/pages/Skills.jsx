@@ -1,24 +1,38 @@
 import LogoLoop from '@/components/LogoLoop';
+import htmlLogo from '@/assets/html.svg';
+import cssLogo from '@/assets/css.svg';
+import javascriptLogo from '@/assets/javascript.svg';
+import csharpLogo from '@/assets/csharp.svg';
+import phpLogo from '@/assets/php.png';
+import blazorLogo from '@/assets/blazor.svg';
+import reactLogo from '@/assets/react.svg';
+import bootstrapLogo from '@/assets/bootstrap.svg';
+import tailwindLogo from '@/assets/tailwindcss.svg';
+import mysqlLogo from '@/assets/mysql.svg';
+import bitbucketLogo from '@/assets/bitbucket.svg';
+import githubLogo from '@/assets/github.svg';
+import visualStudioLogo from '@/assets/visualstudio.svg';
+import vscodeLogo from '@/assets/vscode.svg';
 import '@/index.css'
 
 const skills = [
-    {src: '/src/assets/html.svg', title: 'HTML', scale: 1.55},
-    {src: '/src/assets/css.svg', title: 'CSS', scale: 1.55},
-    {src: '/src/assets/javascript.svg', title: 'JavaScript', scale: 1.3},
-    {src: '/src/assets/csharp.svg', title: 'C#', scale: 1.35},
-    {src: '/src/assets/php.png', title: 'PHP', scale: 1.8},
-    {src: '/src/assets/blazor.svg', title: 'Blazor'},
-    {src: '/src/assets/react.svg', title: 'React'},
-    {src: '/src/assets/bootstrap.svg', title: 'Bootstrap', scale: 1.35},
-    {src: '/src/assets/tailwindcss.svg', title: 'Tailwind'},
+    {src: htmlLogo, title: 'HTML', scale: 1.55},
+    {src: cssLogo, title: 'CSS', scale: 1.55},
+    {src: javascriptLogo, title: 'JavaScript', scale: 1.3},
+    {src: csharpLogo, title: 'C#', scale: 1.35},
+    {src: phpLogo, title: 'PHP', scale: 1.8},
+    {src: blazorLogo, title: 'Blazor'},
+    {src: reactLogo, title: 'React'},
+    {src: bootstrapLogo, title: 'Bootstrap', scale: 1.35},
+    {src: tailwindLogo, title: 'Tailwind'},
 ];
 
 const tools = [
-    {src: '/src/assets/mysql.svg', title: 'MySQL', scale: 1.8},
-    {src: '/src/assets/bitbucket.svg', title: 'Bitbucket'},
-    {src: '/src/assets/github.svg', title: 'GitHub'},
-    {src: '/src/assets/visualstudio.svg', title: 'Visual Studio'},
-    {src: '/src/assets/vscode.svg', title: 'VS Code'},
+    {src: mysqlLogo, title: 'MySQL', scale: 1.8},
+    {src: bitbucketLogo, title: 'Bitbucket'},
+    {src: githubLogo, title: 'GitHub'},
+    {src: visualStudioLogo, title: 'Visual Studio'},
+    {src: vscodeLogo, title: 'VS Code'},
 ];
 
 function Skills() {

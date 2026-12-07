@@ -1,11 +1,16 @@
+import cybersecurityCertificate from '@/assets/certificates/it-specialist-cybersecurity.png'
+import networkSecurityCertificate from '@/assets/certificates/it-specialist-network-security.png'
+import excelCertificate from '@/assets/certificates/microsoft-office-specialist-excel-associate-microsoft-365-apps.png'
+import powerpointCertificate from '@/assets/certificates/microsoft-office-specialist-powerpoint-associate-microsoft-365-apps.png'
+import wordCertificate from '@/assets/certificates/microsoft-office-specialist-word-associate-microsoft-365-apps.png'
 import '@/index.css'
 
 const certificates = [
-    {src: 'src/assets/certificates/it-specialist-cybersecurity.png', title: 'IT Specialist - Cybersecurity', org: 'Certiport', date: '06/20/2023', url: 'https://www.credly.com/badges/ffea7b21-5b02-4200-a8cc-29ebda99b3a5/public_url' },
-    {src: 'src/assets/certificates/it-specialist-network-security.png', title: 'IT Specialist - Network Security', org: 'Certiport', date: '07/03/2022', url: 'https://www.credly.com/badges/416f00dd-d48c-4d7c-bd12-ecde2b7f5686/public_url' },
-    {src: 'src/assets/certificates/microsoft-office-specialist-excel-associate-microsoft-365-apps.png', title: 'MOS: Excel Associate (Microsoft 365 Apps)', org: 'Microsoft', date: '05/22/2024', url: 'https://www.credly.com/badges/032af59d-8165-4a6c-b590-d019fd10e3cc/public_url' },
-    {src: 'src/assets/certificates/microsoft-office-specialist-powerpoint-associate-microsoft-365-apps.png', title: 'MOS: PowerPoint Associate (Microsoft 365 Apps)', org: 'Microsoft', date: '05/21/2024', url: 'https://www.credly.com/badges/a9ab531f-e638-495f-adff-17fff5b343c5/public_url' },
-    {src: 'src/assets/certificates/microsoft-office-specialist-word-associate-microsoft-365-apps.png', title: 'MOS: Word Associate (Microsoft 365 Apps)', org: 'Microsoft', date: '05/20/2024', url: 'https://www.credly.com/badges/1b2776d5-f468-476b-89d9-2e6d07878fd6/public_url' },
+    {src: cybersecurityCertificate, title: 'IT Specialist - Cybersecurity', org: 'Certiport', date: '06/20/2023', url: 'https://www.credly.com/badges/ffea7b21-5b02-4200-a8cc-29ebda99b3a5/public_url' },
+    {src: networkSecurityCertificate, title: 'IT Specialist - Network Security', org: 'Certiport', date: '07/03/2022', url: 'https://www.credly.com/badges/416f00dd-d48c-4d7c-bd12-ecde2b7f5686/public_url' },
+    {src: excelCertificate, title: 'MOS: Excel Associate (Microsoft 365 Apps)', org: 'Microsoft', date: '05/22/2024', url: 'https://www.credly.com/badges/032af59d-8165-4a6c-b590-d019fd10e3cc/public_url' },
+    {src: powerpointCertificate, title: 'MOS: PowerPoint Associate (Microsoft 365 Apps)', org: 'Microsoft', date: '05/21/2024', url: 'https://www.credly.com/badges/a9ab531f-e638-495f-adff-17fff5b343c5/public_url' },
+    {src: wordCertificate, title: 'MOS: Word Associate (Microsoft 365 Apps)', org: 'Microsoft', date: '05/20/2024', url: 'https://www.credly.com/badges/1b2776d5-f468-476b-89d9-2e6d07878fd6/public_url' },
 ];
 
 function Certificates() {

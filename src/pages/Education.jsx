@@ -1,3 +1,4 @@
+import bpsuLogo from '@/assets/bpsu.jpg'
 import '@/index.css'
 
 function Education() {
@@ -9,7 +10,7 @@ function Education() {
                 <div className='flex flex-col gap-5'>
                     <div className='flex items-start gap-3'>
                         <div className='flex-none'>
-                            <img src='src/assets/bpsu.jpg' alt='Bataan Peninsula State University' className='h-14 w-14 rounded-2xl object-cover sm:h-16 sm:w-16'/>
+                            <img src={bpsuLogo} alt='Bataan Peninsula State University' className='h-14 w-14 rounded-2xl object-cover sm:h-16 sm:w-16'/>
                         </div>
                         <div className='min-w-0 flex-1'>
                             <div className='mb-2 flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-3'>
